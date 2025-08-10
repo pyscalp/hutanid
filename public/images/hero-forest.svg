@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#98FB98;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky Background -->
+  <rect width="800" height="400" fill="url(#skyGradient)"/>
+  
+  <!-- Mountains -->
+  <path d="M0 300 L200 200 L400 250 L600 180 L800 220 L800 400 L0 400 Z" fill="#4a5568"/>
+  <path d="M100 320 L300 220 L500 270 L700 200 L800 240 L800 400 L0 400 Z" fill="#2d3748" opacity="0.8"/>
+  
+  <!-- Trees Background -->
+  <ellipse cx="150" cy="350" rx="40" ry="80" fill="#2d5016"/>
+  <ellipse cx="250" cy="330" rx="50" ry="90" fill="#22543d"/>
+  <ellipse cx="350" cy="360" rx="45" ry="85" fill="#2d5016"/>
+  <ellipse cx="450" cy="340" rx="55" ry="95" fill="#22543d"/>
+  <ellipse cx="550" cy="370" rx="40" ry="80" fill="#2d5016"/>
+  <ellipse cx="650" cy="350" rx="50" ry="90" fill="#22543d"/>
+  
+  <!-- Main Trees -->
+  <ellipse cx="100" cy="450" rx="60" ry="120" fill="#15803d"/>
+  <ellipse cx="200" cy="430" rx="70" ry="130" fill="#16a34a"/>
+  <ellipse cx="300" cy="460" rx="65" ry="125" fill="#15803d"/>
+  <ellipse cx="400" cy="440" rx="75" ry="135" fill="#16a34a"/>
+  <ellipse cx="500" cy="470" rx="60" ry="120" fill="#15803d"/>
+  <ellipse cx="600" cy="450" rx="70" ry="130" fill="#16a34a"/>
+  <ellipse cx="700" cy="480" rx="65" ry="125" fill="#15803d"/>
+  
+  <!-- Tree Trunks -->
+  <rect x="95" y="520" width="10" height="80" fill="#8b4513"/>
+  <rect x="195" y="510" width="10" height="90" fill="#8b4513"/>
+  <rect x="295" y="530" width="10" height="70" fill="#8b4513"/>
+  <rect x="395" y="520" width="10" height="80" fill="#8b4513"/>
+  <rect x="495" y="540" width="10" height="60" fill="#8b4513"/>
+  <rect x="595" y="530" width="10" height="70" fill="#8b4513"/>
+  <rect x="695" y="550" width="10" height="50" fill="#8b4513"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="580" width="800" height="20" fill="#8b7355"/>
+</svg>

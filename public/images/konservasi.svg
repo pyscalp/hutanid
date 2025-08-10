@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0fdf4"/>
+  
+  <!-- Protected Area Circle -->
+  <circle cx="200" cy="150" r="120" fill="#dcfce7" stroke="#16a34a" stroke-width="3" stroke-dasharray="10,5"/>
+  
+  <!-- Trees inside protected area -->
+  <ellipse cx="160" cy="130" rx="25" ry="40" fill="#15803d"/>
+  <ellipse cx="200" cy="120" rx="30" ry="45" fill="#16a34a"/>
+  <ellipse cx="240" cy="135" rx="25" ry="40" fill="#15803d"/>
+  <ellipse cx="180" cy="170" rx="20" ry="35" fill="#22c55e"/>
+  <ellipse cx="220" cy="175" rx="25" ry="40" fill="#16a34a"/>
+  
+  <!-- Tree trunks -->
+  <rect x="157" y="160" width="6" height="20" fill="#8b4513"/>
+  <rect x="197" y="155" width="6" height="25" fill="#8b4513"/>
+  <rect x="237" y="165" width="6" height="20" fill="#8b4513"/>
+  <rect x="177" y="195" width="6" height="15" fill="#8b4513"/>
+  <rect x="217" y="200" width="6" height="20" fill="#8b4513"/>
+  
+  <!-- Shield symbol -->
+  <path d="M200 80 L210 85 L210 100 L200 110 L190 100 L190 85 Z" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+  <path d="M200 85 L205 88 L205 98 L200 103 L195 98 L195 88 Z" fill="#4ade80"/>
+  
+  <!-- Hands protecting -->
+  <path d="M120 120 Q110 130 115 145 Q120 155 135 150 Q145 145 140 130 Q135 120 120 120" fill="#fbbf24" opacity="0.7"/>
+  <path d="M280 120 Q290 130 285 145 Q280 155 265 150 Q255 145 260 130 Q265 120 280 120" fill="#fbbf24" opacity="0.7"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8fafc"/>
+  
+  <!-- Research station/lab -->
+  <rect x="50" y="150" width="120" height="80" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <rect x="60" y="160" width="30" height="40" fill="#3b82f6" opacity="0.3"/>
+  <rect x="100" y="160" width="30" height="40" fill="#3b82f6" opacity="0.3"/>
+  <rect x="140" y="160" width="20" height="60" fill="#8b4513"/>
+  
+  <!-- Roof -->
+  <path d="M40 150 L110 120 L180 150 Z" fill="#64748b"/>
+  
+  <!-- Trees being studied -->
+  <ellipse cx="250" cy="180" rx="30" ry="50" fill="#15803d"/>
+  <rect x="247" y="210" width="6" height="20" fill="#8b4513"/>
+  
+  <ellipse cx="320" cy="170" rx="35" ry="55" fill="#16a34a"/>
+  <rect x="317" y="205" width="6" height="25" fill="#8b4513"/>
+  
+  <!-- Research equipment -->
+  <!-- Measuring device -->
+  <rect x="200" y="200" width="8" height="30" fill="#6b7280"/>
+  <circle cx="204" cy="195" r="5" fill="#ef4444"/>
+  <line x1="204" y1="190" x2="204" y2="180" stroke="#ef4444" stroke-width="2"/>
+  
+  <!-- Clipboard with data -->
+  <rect x="280" y="220" width="25" height="35" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+  <line x1="285" y1="230" x2="300" y2="230" stroke="#6b7280" stroke-width="1"/>
+  <line x1="285" y1="235" x2="295" y2="235" stroke="#6b7280" stroke-width="1"/>
+  <line x1="285" y1="240" x2="300" y2="240" stroke="#6b7280" stroke-width="1"/>
+  <line x1="285" y1="245" x2="290" y2="245" stroke="#6b7280" stroke-width="1"/>
+  
+  <!-- Magnifying glass -->
+  <circle cx="350" cy="220" r="12" fill="none" stroke="#6b7280" stroke-width="3"/>
+  <line x1="360" y1="230" x2="370" y2="240" stroke="#6b7280" stroke-width="3"/>
+  
+  <!-- Sample collection -->
+  <rect x="220" y="240" width="15" height="10" fill="#a3a3a3"/>
+  <rect x="225" y="235" width="5" height="5" fill="#22c55e"/>
+  
+  <!-- Data visualization/chart -->
+  <rect x="60" y="210" width="40" height="15" fill="#ffffff" stroke="#6b7280"/>
+  <polyline points="65,220 70,215 75,218 80,212 85,216 90,210 95,214" fill="none" stroke="#22c55e" stroke-width="2"/>
+  
+  <!-- Microscope -->
+  <ellipse cx="130" cy="210" rx="8" ry="4" fill="#6b7280"/>
+  <rect x="127" y="210" width="6" height="15" fill="#6b7280"/>
+  <circle cx="130" cy="205" r="3" fill="#3b82f6"/>
+</svg>

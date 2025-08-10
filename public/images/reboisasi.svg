@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fefce8"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="250" width="400" height="50" fill="#a3a3a3"/>
+  
+  <!-- Planted saplings in rows -->
+  <!-- Row 1 -->
+  <g transform="translate(50, 200)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="8" ry="15" fill="#22c55e"/>
+  </g>
+  
+  <g transform="translate(100, 200)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="8" ry="15" fill="#22c55e"/>
+  </g>
+  
+  <g transform="translate(150, 200)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="8" ry="15" fill="#22c55e"/>
+  </g>
+  
+  <g transform="translate(200, 200)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="8" ry="15" fill="#22c55e"/>
+  </g>
+  
+  <g transform="translate(250, 200)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="8" ry="15" fill="#22c55e"/>
+  </g>
+  
+  <g transform="translate(300, 200)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="8" ry="15" fill="#22c55e"/>
+  </g>
+  
+  <g transform="translate(350, 200)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="8" ry="15" fill="#22c55e"/>
+  </g>
+  
+  <!-- Row 2 -->
+  <g transform="translate(75, 170)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="10" ry="18" fill="#16a34a"/>
+  </g>
+  
+  <g transform="translate(125, 170)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="10" ry="18" fill="#16a34a"/>
+  </g>
+  
+  <g transform="translate(175, 170)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="10" ry="18" fill="#16a34a"/>
+  </g>
+  
+  <g transform="translate(225, 170)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="10" ry="18" fill="#16a34a"/>
+  </g>
+  
+  <g transform="translate(275, 170)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="10" ry="18" fill="#16a34a"/>
+  </g>
+  
+  <g transform="translate(325, 170)">
+    <rect x="-2" y="30" width="4" height="20" fill="#8b4513"/>
+    <ellipse cx="0" cy="25" rx="10" ry="18" fill="#16a34a"/>
+  </g>
+  
+  <!-- Row 3 (background, taller trees) -->
+  <g transform="translate(100, 130)">
+    <rect x="-3" y="40" width="6" height="30" fill="#8b4513"/>
+    <ellipse cx="0" cy="30" rx="15" ry="25" fill="#15803d"/>
+  </g>
+  
+  <g transform="translate(150, 130)">
+    <rect x="-3" y="40" width="6" height="30" fill="#8b4513"/>
+    <ellipse cx="0" cy="30" rx="15" ry="25" fill="#15803d"/>
+  </g>
+  
+  <g transform="translate(200, 130)">
+    <rect x="-3" y="40" width="6" height="30" fill="#8b4513"/>
+    <ellipse cx="0" cy="30" rx="15" ry="25" fill="#15803d"/>
+  </g>
+  
+  <g transform="translate(250, 130)">
+    <rect x="-3" y="40" width="6" height="30" fill="#8b4513"/>
+    <ellipse cx="0" cy="30" rx="15" ry="25" fill="#15803d"/>
+  </g>
+  
+  <g transform="translate(300, 130)">
+    <rect x="-3" y="40" width="6" height="30" fill="#8b4513"/>
+    <ellipse cx="0" cy="30" rx="15" ry="25" fill="#15803d"/>
+  </g>
+  
+  <!-- Planting tools -->
+  <rect x="20" y="220" width="3" height="25" fill="#8b4513"/>
+  <ellipse cx="21.5" cy="215" rx="5" ry="3" fill="#6b7280"/>
+  
+  <!-- Watering can -->
+  <ellipse cx="370" cy="230" rx="8" ry="6" fill="#3b82f6"/>
+  <rect x="375" y="225" width="15" height="3" fill="#3b82f6"/>
+  <circle cx="392" cy="226.5" r="2" fill="#3b82f6"/>
+</svg>
